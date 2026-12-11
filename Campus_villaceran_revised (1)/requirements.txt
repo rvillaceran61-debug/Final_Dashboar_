@@ -1,9 +1,0 @@
-streamlit
-pandas
-numpy
-plotly
-scikit-learn
-scipy
-openpyxl
-wordcloud
-joblib
